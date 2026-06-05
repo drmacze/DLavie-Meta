@@ -45,7 +45,8 @@ export default defineConfig({
     dependencies: {
         "integrations": {
             "chat": "chat@1.0.0",
-            "webchat": "webchat@0.3.0"
+            "webchat": "webchat@0.3.0",
+            "whatsapp": "whatsapp@4.16.0"
         }
     },
 })
