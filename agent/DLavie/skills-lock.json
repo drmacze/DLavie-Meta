@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "skills": {
+    "adk": {
+      "source": "botpress/skills",
+      "sourceType": "github",
+      "skillPath": "skills/adk/SKILL.md",
+      "computedHash": "e025f7039e3ee912754e224e9f5d2766364012f88a9b80def1af66cadca847d9"
+    },
+    "adk-debugger": {
+      "source": "botpress/skills",
+      "sourceType": "github",
+      "skillPath": "skills/adk-debugger/SKILL.md",
+      "computedHash": "7afbde1747b74bb8936d3689ab9de643616b728798bcad3de76d5a27f9924292"
+    },
+    "adk-dev-console": {
+      "source": "botpress/skills",
+      "sourceType": "github",
+      "skillPath": "skills/adk-dev-console/SKILL.md",
+      "computedHash": "da1fb44cc531b5dd3996cff2b6312437644fe23cce17981de367df561139ab65"
+    },
+    "adk-docs": {
+      "source": "botpress/skills",
+      "sourceType": "github",
+      "skillPath": "skills/adk-docs/SKILL.md",
+      "computedHash": "26e8d9628cc5676968b4cba6719ddef236d5f0a358463122a824f703686610ea"
+    },
+    "adk-evals": {
+      "source": "botpress/skills",
+      "sourceType": "github",
+      "skillPath": "skills/adk-evals/SKILL.md",
+      "computedHash": "c33f2ce87b47f95005eb2be259290908d1c3e58a8b2ab47abf23b06470b87d79"
+    },
+    "adk-frontend": {
+      "source": "botpress/skills",
+      "sourceType": "github",
+      "skillPath": "skills/adk-frontend/SKILL.md",
+      "computedHash": "8a5b530d4a79b1f3c26aafe54d3535f6dc37bfecfff91c53685ec530f00bbbaa"
+    },
+    "adk-integrations": {
+      "source": "botpress/skills",
+      "sourceType": "github",
+      "skillPath": "skills/adk-integrations/SKILL.md",
+      "computedHash": "7b310dcc194ab36d23c2a160b38e128f46a249b71488a969c78cc97df84d06b5"
+    }
+  }
+}
