@@ -29,7 +29,7 @@ outputType = "webview"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "cd agent/DLavie && /home/runner/workspace/.bin/adk dev"
+args = "bash agent/DLavie/start-dev.sh"
 waitForPort = 3001
 
 [agent]
@@ -55,3 +55,8 @@ externalPort = 80
 [[ports]]
 localPort = 8081
 externalPort = 8081
+
+[userenv]
+
+[userenv.shared]
+BP_TOKEN = "bp_pat_d7ctWU5XrE0HnCdGMUV1PJU6dMuEfLQEPE61"
