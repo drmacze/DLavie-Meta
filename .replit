@@ -20,6 +20,10 @@ author = "agent"
 task = "workflow.run"
 args = "ADK Dev Server"
 
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "ADK Proxy"
+
 [[workflows.workflow]]
 name = "ADK Dev Server"
 author = "agent"
@@ -31,6 +35,18 @@ outputType = "webview"
 task = "shell.exec"
 args = "bash agent/DLavie/start-dev.sh"
 waitForPort = 3001
+
+[[workflows.workflow]]
+name = "ADK Proxy"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "node adk-proxy.mjs"
+waitForPort = 8080
+
+[workflows.workflow.metadata]
+outputType = "webview"
 
 [agent]
 stack = "PNPM_WORKSPACE"
